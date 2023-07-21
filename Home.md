@@ -27,8 +27,8 @@ de teclado proporcionados por el mismo IDE.
 
 ## Resumen de las clases
 
-- [Clase01 - Compilación de un programa](Resumen/00Compilacion.md)
-- [Clase02 - Entra y Salida de Datos](Resumen/01EntradaYSalidaDeDatos.md)
+- [Clase01 - Compilación de un programa](https://github.com/JesusHuayhua/LP1/wiki/00Compilacion)
+- [Clase02 - Entra y Salida de Datos](https://github.com/JesusHuayhua/LP1/wiki/01-Entrada-y-Salida-de-Datos)
 
 ## Organización del Repositorio
 
