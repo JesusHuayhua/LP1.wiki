@@ -96,4 +96,4 @@ la librería [iomanip](https://en.cppreference.com/w/cpp/header/iomanip) o los q
 | setprecision  | Cambia la precisión de coma flotante                                  |
 | quoted        | Inserta y extrae cadenas entrecomillas con espacios incrustados       |
 
-[\[01 Compilación 👈\]](https://github.com/JesusHuayhua/LP1/wiki/01-Compilacion)  [\[03 Cint 👉\]](03Cin.md)
+[\[01 Compilación 👈\]](https://github.com/JesusHuayhua/LP1/wiki/01-Compilacion)  [\[03 Cint 👉\]](https://github.com/JesusHuayhua/LP1/wiki/03-Cin)
