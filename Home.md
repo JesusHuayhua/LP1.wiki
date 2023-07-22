@@ -6,17 +6,21 @@ En el curso veremos las herramientas proporcionadas por el lenguaje `C++`, imple
 con las técnicas de estructuras de datos y programación orientada  a objetos.
 
 ## Programa Analítico
+## Programa Analítico
 
-- Introducción al Lenguaje C++
-- Entrada y Salida de Datos
-- Archivos
-- Funciones y Alcance de las variables
-- Arreglos y Punteros
-- Programación Orientada a Objetos
-- Operadores Sobrecargados
-- Herencia
-- Punteros a Objetos
-- Plantillas y Bibliotecas Estándar de Plantillas
+| Temas a tratar                                  | Clase                                                                                    |
+| ----------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Introducción al Lenguaje C++                    | [Clase01 - Compilación de un programa](https://github.com/JesusHuayhua/LP1/wiki/01-Compilacion)                                 |
+| Entrada y Salida de Datos                       | [Clase02 - `std::cout`](https://github.com/JesusHuayhua/LP1/wiki/02-Cout) <br> [Clase03 - `std::cin`](https://github.com/JesusHuayhua/LP1/wiki/03-Cin) |
+| Archivos                                        |                                                                                          |
+| Funciones y Alcance de las variables            |                                                                                          |
+| Arreglos y Punteros                             |                                                                                          |
+| Programación Orientada a Objetos                |                                                                                          |
+| Operadores Sobrecargados                        |                                                                                          |
+| Herencia                                        |                                                                                          |
+| Punteros a Objetos                              |                                                                                          |
+| Plantillas y Bibliotecas Estándar de Plantillas |                                                                                          |
+
 
 ## Software para las clases
 
@@ -24,11 +28,6 @@ Durante las clases y evaluaciones, por decisión de los profesores se estará ut
 
 Así que se aconseja que para mejorar la velocidad de uno mientras programa, practicar [typing ⌨️](https://www.typingclub.com/) y buscar los atajos 
 de teclado proporcionados por el mismo IDE.
-
-## Resumen de las clases
-
-- [Clase01 - Compilación de un programa](https://github.com/JesusHuayhua/LP1/wiki/00Compilacion)
-- [Clase02 - Entra y Salida de Datos](https://github.com/JesusHuayhua/LP1/wiki/01-Entrada-y-Salida-de-Datos)
 
 ## Organización del Repositorio
 
@@ -75,6 +74,9 @@ simplifying code. This is the technique used to access standard-library faciliti
 Within a function, a using-directive can be safely used as a notational convenience, but care should be taken with global using-directives because 
 overuse can lead to exactly the name clashes that namespaces were introduced to avoid.
 ```
+> Si bien para las evaluaciones por cuestión de tiempo, se puede complicar el uso de agregar `std::` como prefijo a cada instancia de `STD`.
+>
+> Si podría ser recomendable su uso, pero la idea es para proyecto personales o en trabajo su uso debería de estar prohibido.
 
 # Bibliografía
 
@@ -97,4 +99,3 @@ overuse can lead to exactly the name clashes that namespaces were introduced to 
 
 - [C++ by The Cherno](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
 - [Prebasicos - Club de Algoritmia ESCOM](https://www.youtube.com/playlist?list=PL9wiQuRDQP0qvPPGLQYrmcUBr9UOzW_vu)
-- [C++ Tutorail by GeeksForGeeks](https://www.geeksforgeeks.org/cpp-tutorial/)
