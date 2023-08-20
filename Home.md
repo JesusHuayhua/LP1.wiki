@@ -14,6 +14,7 @@ con las técnicas de estructuras de datos y programación orientada  a objetos.
 | Introducción al Lenguaje C++ | [Compilación de un programa](https://github.com/JesusHuayhua/LP1/blob/main/Resumen/ResumenTemasPasados/01Compilacion.md)                                   |                           [`main.c`](https://github.com/JesusHuayhua/LP1/blob/main/Codigos/TemasPasados/01Compiler/main.c)                            |
 | Entrada y Salida de Datos    | [`std::cout`](https://github.com/JesusHuayhua/LP1/blob/main/Resumen/ResumenTemasPasados/02Cout.md) <br> [`std::cin`](https://github.com/JesusHuayhua/LP1/blob/main/Resumen/ResumenTemasPasados/03Cin.md) | [`cout.cpp`](https://github.com/JesusHuayhua/LP1/blob/main/Codigos/TemasPasados/02Cout/cout.cpp) <br> [`cin.cpp`](https://github.com/JesusHuayhua/LP1/blob/main/Codigos/TemasPasados/03Cin/cin.cpp) |
 | Archivos                     | [Archivo de Texto](https://github.com/JesusHuayhua/LP1/blob/main/Resumen/ResumenTemasPasados/04Archivo.md)                                                 |                     [`archivos.cpp`](https://github.com/JesusHuayhua/LP1/blob/main/Codigos/TemasPasados/04Archivos/archivos.cpp)                      |
+> Estos temas no se van a encontrar en la wiki, para que solo se maneje los del nuevo temario
 
 <h3> Nuevo temario</h3>
 
